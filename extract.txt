@@ -1,0 +1,20 @@
+Assignment ID: ee674b99f9a3a263004f3fab
+Source: Interactive "Daily revenue" chart (date codes D01 through D12)
+
+Reproducible Extraction Steps:
+1. Open the interactive "Daily revenue" chart page for assignment ee674b99f9a3a263004f3fab.
+2. Select/click each date control from D01 through D12 so the exact whole-dollar USD readout updates for that date code.
+3. Record each exact integer value without commas or currency symbols:
+   - D01: 29424
+   - D02: 74224
+   - D03: 65001
+   - D04: 20844
+   - D05: 44255
+   - D06: 70118
+   - D07: 42210
+   - D08: 38350
+   - D09: 86575
+   - D10: 46074
+   - D11: 89469
+   - D12: 86666
+4. Write the resulting JSON object to report.json and commit report.json, README.md, and extract.txt together in a single commit.
